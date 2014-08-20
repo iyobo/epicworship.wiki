@@ -2,7 +2,7 @@ Wanna translate EpicWorship into your own language? **Lovely!!!**
 
 In vigorous compliance to "convention over configuration" and making EpicWorship globally friendly, we have a language system in EpicWorship that makes it easy for natives of a certain locale to automatically use EpicWorship in their native language without having to "configure" a language before-hand or download "language packs".
 
-Custom Bible translations are a different thing altogether. For the most part, most bible translations can be found on opensong.org and added from the bible dialog. But if you need more than that list, see [here](https://github.com/esific/epicworship/wiki/Adding-bible-translations) for information about bible translations. Now on to locale language translations...
+Custom Bible translations are a different thing altogether. For the most part, most bible translations can be found on [opensong.org](http://opensong.org/pages/downloads.html) and added from the bible dialog. But if you need more than that list, see [here](https://github.com/esific/epicworship/wiki/Adding-bible-translations) for information about bible translations. Now on to locale language translations...
 
 ### Here's how to add a new Locale & Translation for EpicWorship
 
