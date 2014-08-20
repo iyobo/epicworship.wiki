@@ -9,4 +9,4 @@ In vigorous compliance to "convention over configuration", we have a language sy
 4. You can then translate those properties in your file.
 5. When done, push/send a pull request and we'll add that into the master branch for the next Release!
 
-Thanks for being awesome.
+Thanks for being awesome :)
