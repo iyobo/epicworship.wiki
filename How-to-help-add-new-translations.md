@@ -1,6 +1,6 @@
 Wanna translate EpicWorship into your own language? **Lovely!!!**
 
-In vigorous compliance to "convention over configuration", we have a language system in EpicWorship that makes it easy for natives of a certain locale to automatically use EpicWorship in their native language without having to "configure" a language before-hand.
+In vigorous compliance to "convention over configuration" and making EpicWorship globally friendly, we have a language system in EpicWorship that makes it easy for natives of a certain locale to automatically use EpicWorship in their native language without having to "configure" a language before-hand or download "language packs".
 
 ### Here's how to add a new Locale & Translation
 
