@@ -2,7 +2,9 @@ Wanna translate EpicWorship into your own language? **Lovely!!!**
 
 In vigorous compliance to "convention over configuration" and making EpicWorship globally friendly, we have a language system in EpicWorship that makes it easy for natives of a certain locale to automatically use EpicWorship in their native language without having to "configure" a language before-hand or download "language packs".
 
-### Here's how to add a new Locale & Translation
+Custom Bible translations are a different thing altogether. See Here for that in case you feel up to the task.
+
+### Here's how to add a new Locale & Translation for EpicWorship
 
 1. Create a GitHub Account if you don't have one already.
 2. Determine the 2-letter [language code](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and 2-letter [country code](http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) of this translation. E.g. pt = Portuguese and BR = Brazil.
